@@ -47,3 +47,15 @@ On touchscreens, drag down to climb and use the on-screen buttons for throttle a
 ## Development
 
 Edit `Zero.html` and refresh the browser to test changes. The file contains the interface, flight model, procedural scenery, synthesized audio, and a bundled copy of Three.js. The Three.js MIT license notice is included in the file.
+
+## How I built it with a coding agent
+
+I made this game as a proof of concept to show my kids how an agent harness and a language model work together. The harness gave the model tools to edit the HTML file and test the game in a browser. I described what I wanted, tried the result, and asked for changes.
+
+These are my five instructions for building the simulator, in order, with the original spelling.
+
+1. “build me a single html file flight simulator that simulates the ww2 japanese kamakazi flighter”
+2. “make it more realistic looking and feeling and make it so I can have dogfights and other ships to attack with torpedos”
+3. “these should not be modes of gameplay but should let me dogfight and do naval missions together in the same mission”
+4. “let's make the mouse control the plane like warthunder does”
+5. “the game needs indicators of some kind to assist the pilot in landing and following a proper landing trajectory and speed”
